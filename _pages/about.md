@@ -42,7 +42,7 @@ Tao Ge is a Research Scientist at Apodex, training Apodex foundation models. Pri
 
 Tao has a keen eye for original research ideas. He pioneered two paradigms now widely used in LLM inference and training:
 
-- **Speculative Decoding.** Tao was the first (in [2022](https://arxiv.org/abs/2203.16487)) to propose the method and name it Speculative Decoding for accelerating Transformer inference. It is now widely used in LLM inference.
+- **Speculative Decoding.** Tao was the first to propose this approach to accelerating Transformer inference in [early 2022](https://arxiv.org/abs/2203.16487), when the term *speculative decoding* had yet to appear in the literature and few expected the approach to deliver substantial speedups. Tao was also **the first to name the technique “speculative decoding”** in his [September 2022 OpenReview submission](https://openreview.net/forum?id=H-VlwsYvVi). The approach has since inspired extensive follow-up research and is now widely used in LLM inference.
 
 - **Persona-driven synthetic data creation.** Tao was the first to propose using personas to generate synthetic data at scale ([June 2024 paper](https://arxiv.org/abs/2406.20094)). The method is widely used in model training and agent simulation.
 
