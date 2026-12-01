@@ -26,6 +26,12 @@ redirect_from:
   animation: badge-pulse 1.4s ease-in-out infinite;
   cursor: default;
 }
+.company-logo {
+  height: 20px;
+  vertical-align: middle;
+  border-radius: 4px;
+  margin-left: 2px;
+}
 </style>
 
 <span class='anchor' id='about-me'></span>
@@ -34,11 +40,21 @@ redirect_from:
 
 Tao Ge is a Research Scientist at Apodex, training Apodex foundation models. Prior to Apodex, Tao was a research scientist at Microsoft and Tencent.
 
-Tao pioneered **Speculative Decoding** and **persona-driven synthetic data creation** -- both are now widely used in LLM inference and training:
+Tao has a keen eye for original research ideas. He pioneered two paradigms now widely used in LLM inference and training:
 
 - **Speculative Decoding.** Tao was the first (in [2022](https://arxiv.org/abs/2203.16487)) to propose the method and name it Speculative Decoding for accelerating Transformer inference. It is now widely used in LLM inference.
 
-- **Persona-driven synthetic data creation.** Tao was the first to propose using personas to generate synthetic data at scale ([June 2024 paper](https://arxiv.org/abs/2406.20094)). The method is widely used to train frontier LLMs, including [OLMo](https://arxiv.org/html/2501.00656v2), [Nemotron](https://aclanthology.org/2026.eacl-long.43.pdf), [SmolLM](https://arxiv.org/html/2502.02737v1), and many others.
+- **Persona-driven synthetic data creation.** Tao was the first to propose using personas to generate synthetic data at scale ([June 2024 paper](https://arxiv.org/abs/2406.20094)). The method is widely used in model training and agent simulation.
+
+  - [OLMo](https://arxiv.org/abs/2501.00656)/[Molmo and PixMo](https://arxiv.org/abs/2409.17146) <img class="company-logo" src="https://github.com/allenai.png?size=64" title="AI2" alt="AI2">
+  - [Nemotron](https://aclanthology.org/2026.eacl-long.43.pdf) <img class="company-logo" src="https://github.com/NVIDIA.png?size=64" title="Nvidia" alt="Nvidia">
+  - [Qwen](https://qwen.ai/home) <img class="company-logo" src="https://github.com/alibaba.png?size=64" title="Alibaba" alt="Alibaba">
+  - [Hunyuan](https://github.com/Tencent-Hunyuan) <img class="company-logo" src="https://github.com/Tencent.png?size=64" title="Tencent" alt="Tencent">
+  - [LongCat](https://arxiv.org/abs/2509.18883)/[EvoCUA](https://arxiv.org/pdf/2601.15876) <img class="company-logo" src="https://github.com/meituan.png?size=64" title="Meituan" alt="Meituan">
+  - [PaddleOCR](https://arxiv.org/pdf/2510.14528) <img class="company-logo" src="https://github.com/baidu.png?size=64" title="Baidu" alt="Baidu">
+  - [SmolLM](https://arxiv.org/abs/2502.02737) <img class="company-logo" src="https://github.com/huggingface.png?size=64" title="Hugging Face" alt="Hugging Face">
+  - [Hermes](https://arxiv.org/abs/2508.18255) <img class="company-logo" src="https://github.com/NousResearch.png?size=64" title="Nous Research" alt="Nous Research">
+  - [Minicpm](https://arxiv.org/abs/2506.07900) <img class="company-logo" src="https://github.com/OpenBMB.png?size=64" title="ModelBest" alt="ModelBest">
 
 
 <span class='anchor' id='publications'></span>
